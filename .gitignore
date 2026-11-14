@@ -1,0 +1,25 @@
+# Model weights — fetched with download_model.sh
+*.gguf
+*.bin
+*.safetensors
+model/*
+!model/.gitkeep
+!model/manifest.json
+
+# Local build of the pinned llama.cpp runtime and its logs
+runtime/
+
+# Python
+venv/
+.venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
